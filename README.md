@@ -16,10 +16,11 @@ A beautiful 30-day Ramadan journal app where users can write daily reflections, 
 - **Deployment**: Vercel (Frontend), Render (Backend)
 
 ## Live Demo
-[Add your deployed URL here]
+https://ramadan-reflections-f68g.vercel.app/
 
 ## Screenshots
-[Add screenshots]
+<img width="2327" height="2096" alt="image" src="https://github.com/user-attachments/assets/3f9e5919-4367-483f-b5c5-841a2e9e4486" />
+
 
 ---
 Built with ❤️ for the Muslim community during Ramadan
