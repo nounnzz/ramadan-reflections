@@ -48,14 +48,12 @@ function App() {
       setReflection(existingEntry.reflection);
       setGratitude(existingEntry.gratitude || '');
       setMood(existingEntry.mood);
-      setEditingEntry(existingEntry);
       setView('journal');
     } else {
       setDay(dayNum);
       setReflection('');
       setGratitude('');
       setMood('peaceful');
-      setEditingEntry(null);
       setView('journal');
     }
   };
