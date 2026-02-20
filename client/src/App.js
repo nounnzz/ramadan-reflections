@@ -9,8 +9,6 @@ function App() {
   const [mood, setMood] = useState('peaceful');
   const [showIconPicker, setShowIconPicker] = useState(false);
   const [entries, setEntries] = useState([]);
-  const [selectedDay, setSelectedDay] = useState(null);
-  const [editingEntry, setEditingEntry] = useState(null);
 
   const icons = [
     { id: 1, src: '/icons/icon1.png', name: 'Prayer Mat' },
@@ -28,8 +26,8 @@ function App() {
   }, [view]);
 
   const fetchEntries = async () => {
-    try {
-      const response = await fetch('http://localhost:5000/api/entries');
+  try {
+    const response = await fetch('https://ramadan-reflections.onrender.com/api/entries');
       const data = await response.json();
       setEntries(data);
     } catch (error) {
@@ -76,7 +74,7 @@ function App() {
       
       console.log('Sending payload:', payload);
       
-      const response = await fetch('http://localhost:5000/api/entries', {
+      const response = await fetch('https://ramadan-reflections.onrender.com/api/entries', {
         method: 'POST',
         headers: {
           'Content-Type': 'application/json',
